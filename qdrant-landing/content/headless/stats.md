@@ -1,6 +1,6 @@
 ---
 stats:
-  githubStars: 35.9k
+  githubStars: 36.0k
   discordMembers: 10.4k
   twitterFollowers: 7.5k
 ---
